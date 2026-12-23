@@ -1,0 +1,8 @@
+﻿Değişken,Sıra,Açıklama,Ortalama |SHAP|,"Spearman ρ (değer, SHAP)",Yön,Pay (%)
+LBXGLT,1,OGTT 2. saat glukoz (mg/dL),0.0467,0.9927,Değer arttıkça Senior olasılığı artıyor,28.1724
+LBXIN,2,İnsülin (µU/mL),0.0386,-0.9809,Değer arttıkça Senior olasılığı azalıyor,23.2536
+LBXGLU,3,Açlık kan şekeri (mg/dL),0.0384,0.9983,Değer arttıkça Senior olasılığı artıyor,23.1705
+BMXBMI,4,Vücut kitle indeksi (BMI),0.025,-0.1853,Değer arttıkça Senior olasılığı azalıyor,15.0491
+RIAGENDR,5,"Cinsiyet (1=Erkek, 2=Kadın)",0.0123,0.866,Değer arttıkça Senior olasılığı artıyor,7.4368
+PAQ605,6,"Orta/yoğun fiziksel aktivite (1=Evet, 2=Hayır)",0.0028,0.2538,Değer arttıkça Senior olasılığı artıyor,1.7014
+DIQ010,7,"Diyabet tanısı (1=Evet, 2=Hayır, 3=Sınırda)",0.002,0.1382,Değer arttıkça Senior olasılığı artıyor,1.2162
